@@ -1,228 +1,48 @@
 # Vamsi Krishna Samavedam
 
-### Data Engineer | Cloud Data Engineering | AI-Enabled Data Systems
+### Data Engineer | Python, SQL & PySpark | AWS, Snowflake & Microsoft Fabric
 
-M.S. Computer Science candidate at Texas State University with professional software development and research experience building **ETL/ELT pipelines, cloud data platforms, data quality workflows, and AI-enabled analytics systems**.
+I build reliable, analytics-ready data systems across ingestion, transformation, data quality, orchestration, and dimensional modeling. My background combines enterprise application development and production support at Accenture with large-scale data processing research at Texas State University and hands-on cloud data engineering projects.
 
-My work focuses on **Python, SQL, AWS, Azure, Apache Spark, PySpark, Snowflake, dbt, Apache Airflow, Azure Data Factory, Databricks, dimensional modeling, and data quality**.
+I am completing an M.S. in Computer Science at Texas State University (December 2026) and am pursuing full-time Data Engineer and Analytics Engineer opportunities in the United States.
 
-I am currently focused on building production-oriented Data Engineering systems across batch, incremental, event-driven, lakehouse, and warehouse architectures.
+[LinkedIn](https://www.linkedin.com/in/vamsi-krishna-samavedam-9a3164205) · [Portfolio](https://vamsi-krishna-samavedam.vercel.app/) · [Email](mailto:samavedamvamsikrishna1@gmail.com)
 
----
+## What I Bring
 
-## Featured Data Engineering Projects
+- **Enterprise engineering experience:** Resolved 1,500+ production incidents, reconciled 15,000+ Salesforce Case records, and delivered 10+ business use cases for Stericycle through Accenture.
+- **Large-scale data processing:** Built Python, Pandas, DuckDB, SQL, and probabilistic record-linkage workflows for 1.5M+ historical records and analyzed 47K+ persona records at Texas State University.
+- **Cloud data platform delivery:** Designed portfolio systems that apply incremental ingestion, distributed processing, warehouse and lakehouse modeling, testing, orchestration, monitoring, and analytics.
 
-### [RetailPulse Data Platform](https://github.com/VamsiKrishnaSamavedam/retailpulse-data-platform)
+## Featured Projects
 
-**End-to-End AWS Data Engineering Platform**
-
-Production-style retail data platform processing 100K+ orders through batch, incremental, and event-driven pipelines.
-
-**Architecture**
-
-PostgreSQL → Python → Amazon S3 Bronze → AWS Glue / PySpark → S3 Silver → Snowflake → dbt → Power BI
-
-Apache Airflow orchestrates the batch workflow, while Amazon SQS and AWS Lambda support event-driven ingestion.
-
-**Key Engineering Features**
-
-- Watermark-based incremental ingestion
-- Primary-key tie breakers
-- AWS Glue / PySpark transformations
-- Schema validation and deduplication
-- Invalid-record quarantine
-- Snowflake Silver and Gold layers
-- Dimensional modeling
-- 43 automated dbt tests
-- Apache Airflow orchestration
-- Parallel AWS Glue execution
-- SQS / Lambda event processing
-- Dead-letter queues
-- CloudWatch monitoring
-- SNS alerting
-
-**Technologies:**  
-Python, SQL, PostgreSQL, AWS S3, AWS Glue, PySpark, Athena, Snowflake, dbt, Apache Airflow, AWS Lambda, SQS, CloudWatch, SNS, Power BI, Docker
-
----
-
-### [Azure Data Engineering Platform](https://github.com/VamsiKrishnaSamavedam/AzureDataFactoryProject)
-
-**Incremental Azure Lakehouse & Data Engineering Platform**
-
-End-to-end Azure Data Engineering solution implementing incremental ingestion, Medallion Architecture, and dimensional data modeling.
-
-**Architecture**
-
-Azure SQL → Azure Data Factory → ADLS Gen2 → Azure Databricks / PySpark → Unity Catalog
-
-**Key Engineering Features**
-
-- Incremental / CDC ingestion
-- Watermark-based processing
-- Metadata-driven ADF pipelines
-- Lookup and ForEach orchestration
-- Conditional pipeline execution
-- Bronze, Silver, and Gold architecture
-- Databricks / PySpark transformations
-- Staging tables
-- Dimension and fact modeling
-- Unity Catalog data management
-- ARM infrastructure exports
-
-**Technologies:**  
-Azure Data Factory, Azure SQL, ADLS Gen2, Azure Databricks, PySpark, Apache Spark, Unity Catalog, Delta Lake, SQL
-
----
-
-### [Adventure Works Data Engineering Project](https://github.com/VamsiKrishnaSamavedam/Adventure_Works_Data_Engineering_Project)
-
-**Azure Medallion Data Engineering Pipeline**
-
-Cloud data platform implementing metadata-driven ingestion and scalable transformation using Azure Data Factory and Databricks.
-
-**Architecture**
-
-Source Data → Azure Data Factory → ADLS Bronze → Databricks / PySpark → ADLS Silver → Synapse Serverless SQL → Power BI
-
-**Key Engineering Features**
-
-- Metadata-driven ingestion
-- Parameterized ADF datasets
-- Lookup → ForEach → Copy pipeline pattern
-- Bronze / Silver / Gold architecture
-- PySpark transformations
-- CSV to Snappy Parquet conversion
-- Synapse Serverless Gold views
-- Analytics-ready datasets
-- Power BI reporting
-
-**Technologies:**  
-Azure Data Factory, ADLS Gen2, Azure Databricks, Apache Spark, PySpark, Azure Synapse Analytics, Parquet, SQL, Power BI
-
----
-
-### [Analyst Agent](https://github.com/VamsiKrishnaSamavedam/Analyst-Agent)
-
-**AI-Assisted Data Quality & Analytics Platform**
-
-Data-quality and analytics application supporting dataset ingestion, profiling, transformation review, SQL analysis, PostgreSQL staging, and ETL validation.
-
-**Key Engineering Features**
-
-- CSV, JSON, and Parquet ingestion
-- Full-dataset quality profiling
-- Null and duplicate detection
-- Human-approved data transformations
-- Source-to-target ETL mapping
-- ETL reconciliation
-- PostgreSQL JSONB raw-data staging
-- Guarded DuckDB SQL execution
-- Natural-language-to-SQL workflows
-- FastAPI application layer
-- 26 automated regression tests
-
-**Technologies:**  
-Python, SQL, PostgreSQL, DuckDB, Pandas, FastAPI, Docker, Pytest, LLMs, LangChain, LangGraph
-
----
-
-## Research & Data Processing Experience
-
-### Probabilistic Record Linkage — Texas State University
-
-As a Graduate Research Assistant, I work on entity resolution across historical baptism, marriage, and burial records.
-
-The project involves:
-
-- Data cleaning and standardization
-- Candidate pair generation
-- Probabilistic record linkage
-- Similarity scoring
-- Entity clustering
-- Family relationship evidence
-- Duplicate-person prediction
-- Historical data quality validation
-
-**Technologies:**  
-Python, Pandas, DuckDB, Splink, Entity Resolution, Logistic Regression, Random Forest
-
----
+| Project | Focus | Highlights |
+| --- | --- | --- |
+| [RetailPulse Data Platform](https://github.com/VamsiKrishnaSamavedam/retailpulse-data-platform) | AWS, Snowflake, dbt, Airflow, PySpark | End-to-end retail platform for 100K+ simulated orders, with watermark-based ingestion, AWS Glue transformations, Snowflake dimensional models, 43 automated dbt tests, event-driven SQS/Lambda processing, and monitoring. |
+| [CMS-HCC V22 to V28 Risk Transition Simulator](https://github.com/VamsiKrishnaSamavedam/cms-hcc-v22-v28-risk-transition-simulator) | Microsoft Fabric, PySpark, Delta Lake, SQL | Bronze–Silver–Gold healthcare analytics workflow for 116,352 member records, including dimensional modeling and held-out evaluation of V28 risk-score estimation. |
+| [Analyst Agent](https://github.com/VamsiKrishnaSamavedam/Analyst-Agent) | Python, FastAPI, DuckDB, PostgreSQL | Reviewable data-quality and analytics workspace with CSV, JSON, and Parquet ingestion; full-dataset profiling; human-approved transformations; guarded local SQL; and ETL reconciliation. |
+| [Azure Data Engineering Platform](https://github.com/VamsiKrishnaSamavedam/AzureDataFactoryProject) | Azure Data Factory, ADLS Gen2, Databricks, Unity Catalog | Incremental lakehouse platform with metadata-driven ADF pipelines, Medallion architecture, PySpark transformations, and curated dimension and fact tables. |
 
 ## Technical Skills
 
-### Programming & Databases
-
-Python • SQL • PostgreSQL • SQL Server • Snowflake • DuckDB
-
-### AWS
-
-Amazon S3 • AWS Glue • Amazon Athena • AWS Lambda • Amazon SQS • Amazon CloudWatch • Amazon SNS
-
-### Azure & Microsoft Data Platform
-
-Azure Data Factory • ADLS Gen2 • Azure Databricks • Azure Synapse Analytics • Microsoft Fabric • OneLake • Delta Lake
-
-### Data Engineering
-
-ETL / ELT • Apache Spark • PySpark • Apache Airflow • dbt Core • CDC • Incremental Loading • Medallion Architecture • Data Quality • Data Validation
-
-### Data Architecture
-
-Data Warehousing • Dimensional Modeling • Star Schema • Fact & Dimension Modeling • Bronze / Silver / Gold Architecture
-
-### Development & Analytics
-
-Docker • Git • FastAPI • REST APIs • Pandas • NumPy • Pytest • Power BI
-
-### AI & Machine Learning
-
-LLMs • LangChain • LangGraph • Entity Resolution • Logistic Regression • Random Forest • Anomaly Detection
-
----
-
-## Certifications
-
-- Microsoft Certified: **Fabric Data Engineer Associate**
-- Microsoft Certified: **SQL AI Developer Associate**
-- NVIDIA: **Building AI Multimodal Systems**
-- Salesforce Certified: **Platform Developer**
-- Salesforce Certified: **Platform Administrator**
-
----
+- **Languages & databases:** Python, SQL, PostgreSQL, Oracle SQL, Snowflake SQL, DuckDB, SOQL/SOSL
+- **Data engineering:** PySpark, Apache Spark, ETL/ELT, incremental loading, CDC, dbt, data quality, reconciliation, Delta Lake
+- **Cloud & warehousing:** AWS S3, Glue, Athena, Lambda, SQS, Snowflake, Azure Data Factory, Databricks, Microsoft Fabric
+- **Architecture & orchestration:** Apache Airflow, Prefect, dimensional modeling, star schema, Medallion architecture
+- **Development & analytics:** Git, Docker, Pandas, Power BI, Salesforce Apex, Batch Apex, Salesforce Flows
 
 ## Education
 
-**Texas State University**  
-M.S. Computer Science  
-2025 – 2026 | GPA: 3.90 / 4.00
+- **Texas State University** — M.S. Computer Science, expected December 2026 · GPA: 3.91/4.00
+- **GITAM University** — B.Tech. Computer Science, 2022
 
-**GITAM University**  
-B.Tech. Computer Science  
-2018 – 2022
+## Certifications
 
----
+- Microsoft Certified: Fabric Data Engineer Associate
+- SQL AI Developer Associate
+- Salesforce Certified: Platform Developer
+- Salesforce Certified: Platform Administrator
 
-## Current Focus
+## Additional Work
 
-I am currently preparing for opportunities in:
-
-- Data Engineering
-- Cloud Data Engineering
-- AWS Data Engineering
-- Azure Data Engineering
-- Databricks Engineering
-- Data Platform Engineering
-- AI-Enabled Data Engineering
-
----
-
-## Connect With Me
-
-**Portfolio:** [vamsi-krishna-samavedam.vercel.app](https://vamsi-krishna-samavedam.vercel.app/)
-
-**LinkedIn:** [Vamsi Krishna Samavedam](https://www.linkedin.com/in/vamsi-krishna-samavedam-9a3164205)
-
-**GitHub:** [VamsiKrishnaSamavedam](https://github.com/VamsiKrishnaSamavedam)
-
-**Email:** [samavedamvamsikrishna1@gmail.com](mailto:samavedamvamsikrishna1@gmail.com)
+- [Adventure Works Data Engineering Project](https://github.com/VamsiKrishnaSamavedam/Adventure_Works_Data_Engineering_Project) — Azure Data Factory, ADLS Gen2, Databricks/PySpark, Synapse Serverless SQL, and Power BI using a Medallion architecture.
