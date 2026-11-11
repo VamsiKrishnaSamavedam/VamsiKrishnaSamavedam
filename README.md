@@ -6,7 +6,7 @@ I build reliable, analytics-ready data systems across ingestion, transformation,
 
 I am completing an M.S. in Computer Science at Texas State University (December 2026) and am pursuing full-time Data Engineer and Analytics Engineer opportunities in the United States.
 
-[LinkedIn](https://www.linkedin.com/in/vamsi-krishna-samavedam-9a3164205) · [Portfolio](https://vamsi-krishna-samavedam.vercel.app/) · [Email](mailto:samavedamvamsikrishna1@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vamsi-krishna-samavedam-9a3164205)  · [Email](mailto:samavedamvamsikrishna1@gmail.com)
 
 ## What I Bring
 
